@@ -1,1 +1,1 @@
-print "hello goodmorn";
+print "hello word";
